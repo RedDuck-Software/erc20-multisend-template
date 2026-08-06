@@ -1,0 +1,35 @@
+{
+  "name": "erc20-multisend-template",
+  "version": "0.1.0",
+  "description": "A browser-only ERC20 multisend template powered by Uniswap Permit2.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node scripts/smoke-test.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "audit:prod": "npm audit --omit=dev",
+    "deploy": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "erc20",
+    "multisend",
+    "permit2",
+    "vite",
+    "react"
+  ],
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0",
+    "wrangler": "^3.78.0"
+  }
+}
